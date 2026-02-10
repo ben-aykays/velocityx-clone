@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xbar - Velocity X</title>
+    <meta name="description" content="Refuel at the Xbar with our selection of healthy smoothies, protein shakes, and snacks.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Oswald:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css?v=1.1">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container">
+            <nav aria-label="Main Navigation">
+                <div class="logo">VELOCITY<span>X</span></div>
+                <div class="hamburger" id="hamburger" aria-label="Toggle Navigation" role="button" tabindex="0">
+                    <!-- Menu Icon -->
+                    <svg class="icon-menu" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/>
+                    </svg>
+                    <!-- Close Icon -->
+                    <svg class="icon-close" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+                    </svg>
+                </div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="program.html">Program</a></li>
+                    <li><a href="trainers.html">Trainers</a></li>
+                    <li><a href="program.html#timetable">Timetable</a></li>
+                    <li><a href="xbar.html" class="active" aria-current="page">Xbar</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="contact.html#home-pt" class="btn-outline" style="padding: 5px 15px; border: 1px solid var(--primary-color); color: var(--primary-color);">Home PT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="section" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1543362906-ac1b48263852?q=80&w=1470&auto=format&fit=crop') center/cover; height: 300px; display: flex; align-items: center; justify-content: center; padding-top: 80px;">
+            <h1 class="text-center">Velocity Xbar</h1>
+        </section>
+
+        <!-- Intro -->
+        <section class="section">
+            <div class="container">
+                <div class="grid-2">
+                    <div>
+                        <h2>Fuel Your Workout</h2>
+                        <p>The Xbar is your ultimate pit stop for pre-workout energy and post-workout recovery. We serve a variety of freshly made protein shakes, smoothies, and healthy snacks designed to complement your training.</p>
+                        <p>Using only the finest ingredients, our nutrition experts have crafted a menu that tastes great and fuels your body.</p>
+                        <a href="#menu" class="btn" style="margin-top: 20px;">View Menu</a>
+                    </div>
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?q=80&w=1374&auto=format&fit=crop" alt="Healthy smoothies at Xbar" loading="lazy" style="border-radius: 5px;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Highlights -->
+        <section id="menu" class="section" style="background-color: var(--accent-color);">
+            <div class="container">
+                <h2 class="text-center">Menu Highlights</h2>
+                <div class="grid-3" style="margin-top: 40px;">
+                    <!-- Item 1 -->
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1577805947697-b9e782af98b9?q=80&w=1470&auto=format&fit=crop" alt="Protein Shake" loading="lazy">
+                        <div class="card-content">
+                            <h3>Muscle Builder</h3>
+                            <p>Whey protein, banana, peanut butter, and almond milk.</p>
+                            <p class="text-primary" style="font-weight: bold; margin-top: 10px;">Rs. 800</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1610970881699-44a5587cabec?q=80&w=1374&auto=format&fit=crop" alt="Green Smoothie" loading="lazy">
+                        <div class="card-content">
+                            <h3>Green Detox</h3>
+                            <p>Spinach, apple, cucumber, lemon, and ginger.</p>
+                            <p class="text-primary" style="font-weight: bold; margin-top: 10px;">Rs. 700</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?q=80&w=1374&auto=format&fit=crop" alt="Acai Bowl" loading="lazy">
+                        <div class="card-content">
+                            <h3>Berry Blast Bowl</h3>
+                            <p>Acai, mixed berries, granola, and honey.</p>
+                            <p class="text-primary" style="font-weight: bold; margin-top: 10px;">Rs. 950</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section text-center">
+            <div class="container">
+                <h2>Visit Us Today</h2>
+                <p>Located inside Velocity X Gym. Open to all members and guests.</p>
+                <a href="contact.html" class="btn">Get Directions</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VelocityX</h4>
+                    <p>Your ultimate destination for fitness and health.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul aria-label="Footer Navigation">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="program.html">Programs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul aria-label="Contact Information">
+                        <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> 123 Fitness St, City</li>
+                        <li><i class="fas fa-phone" aria-hidden="true"></i> +123 456 7890</li>
+                        <li><i class="fas fa-envelope" aria-hidden="true"></i> info@velocityx.com</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="flex">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook fa-2x" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram fa-2x" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter fa-2x" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2024 VelocityX. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
