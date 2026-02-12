@@ -169,7 +169,9 @@ const HomePT = () => {
                             ></textarea>
                         </div>
                         
-                        <button type="submit" className="btn" style={{ width: '100%', marginTop: '10px' }}>Submit Registration</button>
+                        <div style={{ display: 'flex', justifyContent: 'center' }}>
+                            <button type="submit" className="btn" style={{ marginTop: '10px', color: '#fff' }}>Submit Registration</button>
+                        </div>
                     </form>
                 </div>
             </section>

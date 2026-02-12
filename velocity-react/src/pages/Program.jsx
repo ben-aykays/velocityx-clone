@@ -28,7 +28,7 @@ const Program = () => {
                                 <p><strong>Duration:</strong> 8 Sessions</p>
                                 <p><strong>Dates:</strong> Feb 2 - Feb 18</p>
                                 <p className="text-primary" style={{ fontSize: '1.2rem', fontWeight: 'bold', margin: '10px 0' }}>Rs. 8,000</p>
-                                <Link to="/contact" className="btn" style={{ width: '100%', textAlign: 'center' }}>Register Now</Link>
+                                <Link to="/contact" className="btn">Register Now</Link>
                             </div>
                         </div>
 
@@ -42,7 +42,7 @@ const Program = () => {
                                 <p><strong>Duration:</strong> 12 Sessions</p>
                                 <p><strong>Dates:</strong> Feb 5 - Mar 5</p>
                                 <p className="text-primary" style={{ fontSize: '1.2rem', fontWeight: 'bold', margin: '10px 0' }}>Rs. 10,000</p>
-                                <Link to="/contact" className="btn" style={{ width: '100%', textAlign: 'center' }}>Register Now</Link>
+                                <Link to="/contact" className="btn">Register Now</Link>
                             </div>
                         </div>
 
@@ -56,7 +56,7 @@ const Program = () => {
                                 <p><strong>Duration:</strong> 10 Sessions</p>
                                 <p><strong>Dates:</strong> Feb 10 - Mar 10</p>
                                 <p className="text-primary" style={{ fontSize: '1.2rem', fontWeight: 'bold', margin: '10px 0' }}>Rs. 9,000</p>
-                                <Link to="/contact" className="btn" style={{ width: '100%', textAlign: 'center' }}>Register Now</Link>
+                                <Link to="/contact" className="btn">Register Now</Link>
                             </div>
                         </div>
                     </div>
@@ -78,7 +78,7 @@ const Program = () => {
                                     <li><i className="fas fa-check text-primary" aria-hidden="true"></i> Floor Trainer</li>
                                     <li><i className="fas fa-check text-primary" aria-hidden="true"></i> Locker Access</li>
                                 </ul>
-                                <Link to="/contact" className="btn-outline" style={{ width: '100%' }}>Join Now</Link>
+                                <Link to="/contact" className="btn">Join Now</Link>
                             </div>
                         </div>
 
@@ -93,7 +93,7 @@ const Program = () => {
                                     <li><i className="fas fa-check text-primary" aria-hidden="true"></i> Locker Access</li>
                                     <li><i className="fas fa-check text-primary" aria-hidden="true"></i> 1 PT Session</li>
                                 </ul>
-                                <Link to="/contact" className="btn" style={{ width: '100%' }}>Join Now</Link>
+                                <Link to="/contact" className="btn">Join Now</Link>
                             </div>
                         </div>
 
@@ -106,7 +106,7 @@ const Program = () => {
                                     <li><i className="fas fa-check text-primary" aria-hidden="true"></i> 3 PT Sessions</li>
                                     <li><i className="fas fa-check text-primary" aria-hidden="true"></i> Diet Plan</li>
                                 </ul>
-                                <Link to="/contact" className="btn-outline" style={{ width: '100%' }}>Join Now</Link>
+                                <Link to="/contact" className="btn">Join Now</Link>
                             </div>
                         </div>
 
@@ -119,7 +119,7 @@ const Program = () => {
                                     <li><i className="fas fa-check text-primary" aria-hidden="true"></i> 5 PT Sessions</li>
                                     <li><i className="fas fa-check text-primary" aria-hidden="true"></i> Advanced Diet Plan</li>
                                 </ul>
-                                <Link to="/contact" className="btn-outline" style={{ width: '100%' }}>Join Now</Link>
+                                <Link to="/contact" className="btn">Join Now</Link>
                             </div>
                         </div>
                     </div>

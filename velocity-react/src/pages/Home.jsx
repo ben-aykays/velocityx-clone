@@ -14,7 +14,7 @@ const Home = () => {
                     <h1>GET STARTED TODAY!</h1>
                     {/* <p>Join the elite fitness community. State-of-the-art equipment, expert trainers, and a vibe that drives results.</p> */}
                     <div className="hero-buttons">
-                        <Link to="/program" className="btn btn-green">REGISTER NOW</Link>
+                        <Link to="/program" className="btn" style={{ fontSize: '1.2rem' }}>REGISTER NOW</Link>
                     </div>
                 </div>
             </section>
@@ -75,7 +75,7 @@ const Home = () => {
                             <div className="card-content">
                                 <h3>Yoga</h3>
                                 <p>Find your balance and flexibility with our expert-led yoga sessions.</p>
-                                <Link to="/program" className="btn" style={{ width: '100%' }}>View Details</Link>
+                                <Link to="/program" className="btn">View Details</Link>
                             </div>
                         </div>
                         <div className="card">
@@ -83,7 +83,7 @@ const Home = () => {
                             <div className="card-content">
                                 <h3>Cardio Blast</h3>
                                 <p>High intensity interval training to boost your endurance and burn calories.</p>
-                                <Link to="/program" className="btn" style={{ width: '100%' }}>View Details</Link>
+                                <Link to="/program" className="btn">View Details</Link>
                             </div>
                         </div>
                         <div className="card">
@@ -91,7 +91,7 @@ const Home = () => {
                             <div className="card-content">
                                 <h3>Strength</h3>
                                 <p>Build muscle and power with our comprehensive strength training programs.</p>
-                                <Link to="/program" className="btn" style={{ width: '100%' }}>View Details</Link>
+                                <Link to="/program" className="btn">View Details</Link>
                             </div>
                         </div>
                     </div>

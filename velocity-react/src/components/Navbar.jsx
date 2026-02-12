@@ -63,7 +63,7 @@ const Navbar = () => {
                             <Link 
                                 to="/home-pt" 
                                 className="btn-outline" 
-                                style={{ padding: '8px 20px', border: '1px solid var(--primary-color)', color: 'var(--primary-color)' }}
+                                style={{ padding: '8px 20px', minWidth: 'auto', fontSize: '0.9rem' }}
                             >
                                 Home PT
                             </Link>
