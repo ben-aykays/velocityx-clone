@@ -1,21 +1,40 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
-import headBg from '../assets/head-bg.jpg';
+import React, { useEffect } from 'react';
+import { Link, useLocation } from 'react-router-dom';
+import xbarBg from '../assets/xbar-bg.png';
 import xbarMenu from '../assets/xbar-menu.png';
 
 const Xbar = () => {
+    const location = useLocation();
+
+    useEffect(() => {
+        if (location.hash) {
+            const element = document.getElementById(location.hash.substring(1));
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+    }, [location]);
+
     return (
         <main>
             {/* Page Header */}
-            <section className="section" style={{ background: `linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(${headBg}) center/cover`, height: '300px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingTop: '80px' }}>
-                <h1 className="text-center">Velocity Xbar</h1>
+            <section className="section" style={{ background: 'var(--secondary-color)', minHeight: '200px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingTop: '100px', paddingBottom: '20px' }}>
+                <h1 className="text-center" style={{ margin: 0, lineHeight: 1.2 }}>Velocity Xbar</h1>
             </section>
 
-            {/* Menu Section */}
-            <section className="section" style={{ backgroundColor: 'var(--accent-color)' }}>
+            {/* Intro */}
+            <section className="section">
                 <div className="container">
-                    <div className="text-center">
-                        <img src={xbarMenu} alt="Velocity Xbar Menu" style={{ maxWidth: '100%', height: 'auto', borderRadius: '10px', boxShadow: '0 4px 8px rgba(0,0,0,0.2)' }} />
+                    <div className="grid-2">
+                        <div>
+                            <h2>Fuel Your Workout</h2>
+                            <p>The Xbar is your ultimate pit stop for pre-workout energy and post-workout recovery. We serve a variety of freshly made protein shakes, smoothies, and healthy snacks designed to complement your training.</p>
+                            <p>Using only the finest ingredients, our nutrition experts have crafted a menu that tastes great and fuels your body.</p>
+                            <Link to="/contact" className="btn" style={{ marginTop: '20px' }}>Get Directions</Link>
+                        </div>
+                        <div>
+                            <img src={xbarBg} alt="Healthy smoothies at Xbar" loading="lazy" style={{ borderRadius: '5px' }} />
+                        </div>
                     </div>
                 </div>
             </section>

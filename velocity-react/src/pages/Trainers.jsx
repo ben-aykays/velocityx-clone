@@ -1,57 +1,91 @@
 import React from 'react';
-import trainerBg from '../assets/trainer-bg.jpg';
-import saadBg from '../assets/saad-bg.jpg';
-import personalBg from '../assets/personal-bg.jpg';
-import wasifBg from '../assets/wasif-bg.jpg';
-import headBg from '../assets/head-bg.jpg';
+import rambeelImg from '../assets/rambeel.jpg';
+import shafiqImg from '../assets/shafiq.jpg';
+import shoaibImg from '../assets/test-shoaib.jpg';
+import saadImg from '../assets/saad-bg.jpg';
+import wasifImg from '../assets/wasif-bg.jpg';
+import zaraImg from '../assets/zara-bg.jpg';
 
 const Trainers = () => {
+    const trainersData = [
+        {
+            name: "Rambeel",
+            title: "Crossfit Coach",
+            description: "High-energy coach pushing you to your limits with functional fitness.",
+            image: rambeelImg,
+            socials: { instagram: "#", facebook: "#" }
+        },
+        {
+            name: "Shafiq",
+            title: "Nutritionist & Trainer",
+            description: "Combining fitness with nutrition for a holistic health approach.",
+            image: shafiqImg,
+            socials: { instagram: "#", facebook: "#" }
+        },
+        {
+            name: "Shoaib",
+            title: "Boxing Coach",
+            description: "Expert trainer with years of experience in boxing and conditioning.",
+            image: shoaibImg,
+            socials: { instagram: "#", facebook: "#" }
+        },
+        {
+            name: "Saad",
+            title: "MMA Instructor",
+            description: "Black belt practitioner focused on technique and combat conditioning.",
+            image: saadImg,
+            socials: { instagram: "#", facebook: "#" }
+        },
+        {
+            name: "Wasif",
+            title: "Strength Coach",
+            description: "Specializing in powerlifting and functional strength development.",
+            image: wasifImg,
+            socials: { instagram: "#", facebook: "#" }
+        },
+        {
+            name: "Zara",
+            title: "Yoga Instructor",
+            description: "Certified yoga practitioner focusing on flexibility and mindfulness.",
+            image: zaraImg,
+            socials: { instagram: "#", facebook: "#" }
+        }
+    ];
+
     return (
         <main>
             {/* Page Header */}
-            <section className="section" style={{ background: `linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(${headBg}) center/cover`, height: '300px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingTop: '80px' }}>
-                <h1 className="text-center">Meet Our Team</h1>
+            <section className="section" style={{ background: 'var(--secondary-color)', minHeight: '200px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingTop: '100px', paddingBottom: '20px' }}>
+                <h1 className="text-center" style={{ margin: 0, lineHeight: 1.2 }}>Meet Our Team</h1>
             </section>
 
             {/* Trainers Grid */}
-            <section className="section" style={{ paddingBottom: '0' }}>
-                <div className="container" style={{ maxWidth: '100%', padding: '0 40px' }}>
-                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '0' }}>
-                        {/* Trainer 1 */}
-                        <div className="card" style={{ borderRadius: '0', boxShadow: 'none', background: 'transparent' }}>
-                            <img src={trainerBg} alt="Duane Castellino" loading="lazy" style={{ width: '100%', height: '400px', objectFit: 'cover', objectPosition: 'top' }} />
-                            <div className="card-content text-center" style={{ padding: '20px 10px' }}>
-                                <h3 style={{ textTransform: 'uppercase', fontSize: '1.2rem', marginBottom: '5px' }}>DUANE CASTELLINO</h3>
-                                <p className="text-primary" style={{ fontWeight: 'bold', fontSize: '0.9rem', margin: '0' }}>HEAD TRAINER</p>
+            <section className="section">
+                <div className="container">
+                    <div className="grid-3">
+                        {trainersData.map((trainer, index) => (
+                            <div key={index} className="card">
+                                <img 
+                                    src={trainer.image} 
+                                    alt={trainer.name} 
+                                    loading="lazy" 
+                                    style={{ width: '100%', height: '500px', objectFit: 'cover', objectPosition: 'top' }} 
+                                />
+                                <div className="card-content">
+                                    <h3>{trainer.name}</h3>
+                                    <p className="text-primary" style={{ fontWeight: 'bold', marginBottom: '10px' }}>{trainer.title}</p>
+                                    <p>{trainer.description}</p>
+                                    <div className="flex" style={{ marginTop: '15px', gap: '15px' }}>
+                                        <a href={trainer.socials.instagram} aria-label={`${trainer.name} on Instagram`}>
+                                            <i className="fab fa-instagram" aria-hidden="true"></i>
+                                        </a>
+                                        <a href={trainer.socials.facebook} aria-label={`${trainer.name} on Facebook`}>
+                                            <i className="fab fa-facebook" aria-hidden="true"></i>
+                                        </a>
+                                    </div>
+                                </div>
                             </div>
-                        </div>
-
-                        {/* Trainer 2 */}
-                        <div className="card" style={{ borderRadius: '0', boxShadow: 'none', background: 'transparent' }}>
-                            <img src={saadBg} alt="Muhammad Saad" loading="lazy" style={{ width: '100%', height: '400px', objectFit: 'cover', objectPosition: 'top' }} />
-                            <div className="card-content text-center" style={{ padding: '20px 10px' }}>
-                                <h3 style={{ textTransform: 'uppercase', fontSize: '1.2rem', marginBottom: '5px' }}>MUHAMMAD SAAD</h3>
-                                <p className="text-primary" style={{ fontWeight: 'bold', fontSize: '0.9rem', margin: '0' }}>PERSONAL TRAINER</p>
-                            </div>
-                        </div>
-
-                        {/* Trainer 3 */}
-                        <div className="card" style={{ borderRadius: '0', boxShadow: 'none', background: 'transparent' }}>
-                            <img src={personalBg} alt="Rab Nawaz" loading="lazy" style={{ width: '100%', height: '400px', objectFit: 'cover', objectPosition: 'top' }} />
-                            <div className="card-content text-center" style={{ padding: '20px 10px' }}>
-                                <h3 style={{ textTransform: 'uppercase', fontSize: '1.2rem', marginBottom: '5px' }}>RAB NAWAZ</h3>
-                                <p className="text-primary" style={{ fontWeight: 'bold', fontSize: '0.9rem', margin: '0' }}>FITNESS COACH</p>
-                            </div>
-                        </div>
-
-                        {/* Trainer 4 */}
-                        <div className="card" style={{ borderRadius: '0', boxShadow: 'none', background: 'transparent' }}>
-                            <img src={wasifBg} alt="Muhammad Wasif" loading="lazy" style={{ width: '100%', height: '400px', objectFit: 'cover', objectPosition: 'top' }} />
-                            <div className="card-content text-center" style={{ padding: '20px 10px' }}>
-                                <h3 style={{ textTransform: 'uppercase', fontSize: '1.2rem', marginBottom: '5px' }}>MUHAMMAD WASIF</h3>
-                                <p className="text-primary" style={{ fontWeight: 'bold', fontSize: '0.9rem', margin: '0' }}>FITNESS TRAINER</p>
-                            </div>
-                        </div>
+                        ))}
                     </div>
                 </div>
             </section>

@@ -1,73 +1,73 @@
 import React from 'react';
-import headBg from '../assets/head-bg.jpg';
 
 const TimeTable = () => {
     return (
         <main>
             {/* Page Header */}
-            <section className="section" style={{ background: `linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(${headBg}) center/cover`, height: '300px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingTop: '80px' }}>
-                <h1 className="text-center">Class Timetable</h1>
+            <section className="section" style={{ background: 'var(--secondary-color)', minHeight: '200px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingTop: '100px', paddingBottom: '20px' }}>
+                <h1 className="text-center" style={{ margin: 0, lineHeight: 1.2 }}>Class Timetable</h1>
             </section>
 
             {/* Timetable */}
-            <section className="section" style={{ backgroundColor: 'var(--accent-color)' }}>
+            <section className="section">
                 <div className="container">
-                    <div className="table-responsive" tabIndex="0" role="region" aria-label="Class Timetable">
-                        <table style={{ width: '100%', borderCollapse: 'collapse', backgroundColor: '#fff', color: '#000', fontFamily: 'var(--font-main)' }}>
+                    <h2 className="text-center">Weekly Schedule</h2>
+                    <div className="table-responsive" tabIndex="0" role="region" aria-label="Class Timetable" style={{ marginTop: '40px' }}>
+                        <table>
                             <thead>
-                                <tr style={{ background: 'linear-gradient(to bottom, #333, #000)', color: '#fff' }}>
-                                    <th style={{ padding: '15px', border: '1px solid #444', textAlign: 'center' }}>Group</th>
-                                    <th style={{ padding: '15px', border: '1px solid #444', textAlign: 'center' }}>Package</th>
-                                    <th style={{ padding: '15px', border: '1px solid #444', textAlign: 'center' }}>Start Date</th>
-                                    <th style={{ padding: '15px', border: '1px solid #444', textAlign: 'center' }}>End Date</th>
-                                    <th style={{ padding: '15px', border: '1px solid #444', textAlign: 'center' }}>Monday</th>
-                                    <th style={{ padding: '15px', border: '1px solid #444', textAlign: 'center' }}>Tuesday</th>
-                                    <th style={{ padding: '15px', border: '1px solid #444', textAlign: 'center' }}>Wednesday</th>
-                                    <th style={{ padding: '15px', border: '1px solid #444', textAlign: 'center' }}>Thursday</th>
-                                    <th style={{ padding: '15px', border: '1px solid #444', textAlign: 'center' }}>Friday</th>
-                                    <th style={{ padding: '15px', border: '1px solid #444', textAlign: 'center' }}>Saturday</th>
-                                    <th style={{ padding: '15px', border: '1px solid #444', textAlign: 'center' }}>Sunday</th>
+                                <tr>
+                                    <th scope="col">Package</th>
+                                    <th scope="col">Timing</th>
+                                    <th scope="col">Start</th>
+                                    <th scope="col">End</th>
+                                    <th scope="col">Mon</th>
+                                    <th scope="col">Tue</th>
+                                    <th scope="col">Wed</th>
+                                    <th scope="col">Thu</th>
+                                    <th scope="col">Fri</th>
+                                    <th scope="col">Sat</th>
+                                    <th scope="col">Sun</th>
                                 </tr>
                             </thead>
                             <tbody>
-                                <tr style={{ borderBottom: '1px solid #ddd' }}>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center', fontWeight: 'bold' }}>LADIES</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}>Yoga</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}>2 Feb 2026</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}>18 Feb 2026</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center', fontSize: '0.9rem' }}>3:00 PM -<br/>4:00 PM</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}></td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center', fontSize: '0.9rem' }}>3:00 PM -<br/>4:00 PM</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}></td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center', fontSize: '0.9rem' }}>3:00 PM -<br/>4:00 PM</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}></td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}></td>
+                                <tr>
+                                    <td>Yoga with Farisa</td>
+                                    <td>3:00 - 4:00 pm</td>
+                                    <td>26-07-2024</td>
+                                    <td>22-08-2024</td>
+                                    <td><i className="fas fa-check text-primary" aria-label="Yes"></i></td>
+                                    <td></td>
+                                    <td><i className="fas fa-check text-primary" aria-label="Yes"></i></td>
+                                    <td></td>
+                                    <td><i className="fas fa-check text-primary" aria-label="Yes"></i></td>
+                                    <td></td>
+                                    <td></td>
                                 </tr>
-                                <tr style={{ borderBottom: '1px solid #ddd' }}>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center', fontWeight: 'bold' }}>GENTS</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}>MMA</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}>5 Feb 2026</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}>5 Mar 2026</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}></td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center', fontSize: '0.9rem' }}>5:00 PM -<br/>6:00 PM</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}></td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center', fontSize: '0.9rem' }}>5:00 PM -<br/>6:00 PM</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}></td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center', fontSize: '0.9rem' }}>5:00 PM -<br/>6:00 PM</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}></td>
+                                <tr>
+                                    <td>MMA Basic</td>
+                                    <td>5:00 - 6:00 pm</td>
+                                    <td>01-08-2024</td>
+                                    <td>31-08-2024</td>
+                                    <td></td>
+                                    <td><i className="fas fa-check text-primary" aria-label="Yes"></i></td>
+                                    <td></td>
+                                    <td><i className="fas fa-check text-primary" aria-label="Yes"></i></td>
+                                    <td></td>
+                                    <td><i className="fas fa-check text-primary" aria-label="Yes"></i></td>
+                                    <td></td>
                                 </tr>
-                                <tr style={{ borderBottom: '1px solid #ddd' }}>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center', fontWeight: 'bold' }}>MIX</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}>Zumba</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}>10 Feb 2026</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}>10 Mar 2026</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center', fontSize: '0.9rem' }}>6:30 PM -<br/>7:30 PM</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}></td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center', fontSize: '0.9rem' }}>6:30 PM -<br/>7:30 PM</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}></td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center', fontSize: '0.9rem' }}>6:30 PM -<br/>7:30 PM</td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}></td>
-                                    <td style={{ padding: '15px', border: '1px solid #ddd', textAlign: 'center' }}></td>
+                                <tr>
+                                    <td>Zumba Fitness</td>
+                                    <td>6:30 - 7:30 pm</td>
+                                    <td>05-08-2024</td>
+                                    <td>05-09-2024</td>
+                                    <td><i className="fas fa-check text-primary" aria-label="Yes"></i></td>
+                                    <td></td>
+                                    <td><i className="fas fa-check text-primary" aria-label="Yes"></i></td>
+                                    <td></td>
+                                    <td><i className="fas fa-check text-primary" aria-label="Yes"></i></td>
+                                    <td></td>
+                                    <td></td>
                                 </tr>
                             </tbody>
                         </table>

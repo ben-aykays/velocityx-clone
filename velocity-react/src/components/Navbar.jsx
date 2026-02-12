@@ -58,11 +58,11 @@ const Navbar = () => {
                         <li><Link to="/trainers" className={location.pathname === '/trainers' ? 'active' : ''}>Trainers</Link></li>
                         <li><Link to="/timetable" className={location.pathname === '/timetable' ? 'active' : ''} onClick={closeMenu}>Timetable</Link></li>
                         <li><Link to="/xbar" className={location.pathname === '/xbar' ? 'active' : ''}>Xbar</Link></li>
-                        <li><Link to="/contact" className={location.pathname === '/contact' ? 'active' : ''}>Contact Us</Link></li>
+                        <li><Link to="/contact" className={location.pathname === '/contact' && !location.hash ? 'active' : ''}>Contact Us</Link></li>
                         <li>
                             <Link 
-                                to="/home-pt" 
-                                className="btn-outline" 
+                                to="/contact#home-pt" 
+                                className={`btn-outline ${location.hash === '#home-pt' ? 'active' : ''}`} 
                                 style={{ padding: '8px 20px', minWidth: 'auto', fontSize: '0.9rem' }}
                             >
                                 Home PT

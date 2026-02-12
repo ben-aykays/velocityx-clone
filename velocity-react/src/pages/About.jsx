@@ -1,15 +1,12 @@
 import React from 'react';
-import ImageCarousel from '../components/ImageCarousel';
-import treadmillBg from '../assets/treadmill-bg.jpg';
-import welcomeBg from '../assets/welcome-bg.jpg';
-import headBg from '../assets/head-bg.jpg';
+import aboutBg from '../assets/about-bg.jpg';
 
 const About = () => {
     return (
         <main>
             {/* Page Header */}
-            <section className="section" style={{ background: `linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(${headBg}) center/cover`, minHeight: '300px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingTop: '100px' }}>
-                <h1 className="text-center">About Velocity X</h1>
+            <section className="section" style={{ background: 'var(--secondary-color)', minHeight: '200px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingTop: '100px', paddingBottom: '20px' }}>
+                <h1 className="text-center" style={{ margin: 0, lineHeight: 1.2 }}>About Velocity X</h1>
             </section>
 
             {/* About Content */}
@@ -23,7 +20,7 @@ const About = () => {
                             <p>We believe that when you come to VelocityX you’re not just joining another gym, you’re stepping into a world of like-minded people who are here to give you everything you need to get a solid workout.</p>
                         </div>
                         <div>
-                            <ImageCarousel images={[treadmillBg, welcomeBg]} />
+                            <img src={aboutBg} alt="VelocityX Gym Equipment" loading="lazy" style={{ borderRadius: '8px', boxShadow: '0 10px 30px rgba(0,0,0,0.3)' }} />
                         </div>
                     </div>
                 </div>

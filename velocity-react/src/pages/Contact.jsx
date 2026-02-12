@@ -1,12 +1,25 @@
-import React from 'react';
-import headBg from '../assets/head-bg.jpg';
+import React, { useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
+import HomePTForm from '../components/HomePTForm';
 
 const Contact = () => {
+    const location = useLocation();
+
+    useEffect(() => {
+        // Handle scroll to anchor if present in URL
+        if (location.hash === '#home-pt') {
+            const element = document.getElementById('home-pt');
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+    }, [location]);
+
     return (
         <main>
             {/* Page Header */}
-            <section className="section" style={{ background: `linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(${headBg}) center/cover`, height: '300px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingTop: '80px' }}>
-                <h1 className="text-center">Get In Touch</h1>
+            <section className="section" style={{ background: 'var(--secondary-color)', minHeight: '200px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingTop: '100px', paddingBottom: '20px' }}>
+                <h1 className="text-center" style={{ margin: 0, lineHeight: 1.2 }}>Contact Us</h1>
             </section>
 
             {/* Contact Info & Map */}
@@ -57,6 +70,9 @@ const Contact = () => {
                     </div>
                 </div>
             </section>
+
+            {/* Home PT Registration Form */}
+            <HomePTForm />
         </main>
     );
 };

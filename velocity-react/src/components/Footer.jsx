@@ -7,41 +7,37 @@ const Footer = () => {
             <div className="container">
                 <div className="footer-grid">
                     <div className="footer-col">
+                        <h4>VelocityX</h4>
+                        <p>Your ultimate destination for fitness and health.</p>
+                    </div>
+                    <div className="footer-col">
                         <h4>Quick Links</h4>
-                        <ul>
+                        <ul aria-label="Footer Navigation">
                             <li><Link to="/">Home</Link></li>
                             <li><Link to="/about">About Us</Link></li>
                             <li><Link to="/program">Programs</Link></li>
-                            <li><Link to="/trainers">Trainers</Link></li>
-                            <li><Link to="/contact">Contact Us</Link></li>
+                            <li><Link to="/contact">Contact</Link></li>
                         </ul>
                     </div>
                     <div className="footer-col">
-                        <h4>Contact Info</h4>
-                        <ul>
-                            <li>123 Fitness Street, Gym City</li>
-                            <li>+92 300 1234567</li>
-                            <li>info@velocityx.com</li>
-                            <li>Mon - Sat: 6:00 AM - 10:00 PM</li>
+                        <h4>Contact Us</h4>
+                        <ul aria-label="Contact Information">
+                            <li><i className="fas fa-map-marker-alt" aria-hidden="true"></i> 123 Fitness St, City</li>
+                            <li><i className="fas fa-phone" aria-hidden="true"></i> +123 456 7890</li>
+                            <li><i className="fas fa-envelope" aria-hidden="true"></i> info@velocityx.com</li>
                         </ul>
                     </div>
                     <div className="footer-col">
                         <h4>Follow Us</h4>
-                        <div className="footer-social-links">
-                            <a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
-                                <i className="fab fa-facebook-f"></i>
-                            </a>
-                            <a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
-                                <i className="fab fa-instagram"></i>
-                            </a>
-                            <a href="https://www.twitter.com" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
-                                <i className="fab fa-twitter"></i>
-                            </a>
+                        <div className="flex">
+                            <a href="#" aria-label="Facebook"><i className="fab fa-facebook fa-2x" aria-hidden="true"></i></a>
+                            <a href="#" aria-label="Instagram"><i className="fab fa-instagram fa-2x" aria-hidden="true"></i></a>
+                            <a href="#" aria-label="Twitter"><i className="fab fa-twitter fa-2x" aria-hidden="true"></i></a>
                         </div>
                     </div>
                 </div>
                 <div className="copyright">
-                    <p>&copy; {new Date().getFullYear()} Velocity X. All Rights Reserved.</p>
+                    &copy; 2024 VelocityX. All Rights Reserved.
                 </div>
             </div>
         </footer>

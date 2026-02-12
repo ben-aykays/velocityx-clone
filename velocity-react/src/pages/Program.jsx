@@ -9,8 +9,8 @@ const Program = () => {
     return (
         <main>
             {/* Page Header */}
-            <section className="section" style={{ background: `linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(${headBg}) center/cover`, height: '300px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingTop: '80px' }}>
-                <h1 className="text-center">Programs & Pricing</h1>
+            <section className="section" style={{ background: 'var(--secondary-color)', minHeight: '200px', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingTop: '100px', paddingBottom: '20px' }}>
+                <h1 className="text-center" style={{ margin: 0, lineHeight: 1.2 }}>Our Programs</h1>
             </section>
 
             {/* Programs List */}
@@ -20,7 +20,7 @@ const Program = () => {
                     <div className="grid-3" style={{ marginTop: '40px' }}>
                         {/* Yoga */}
                         <div className="card">
-                            <img src={yogaBg} alt="Yoga Class" loading="lazy" style={{ objectFit: 'contain', objectPosition: 'center', backgroundColor: '#fff' }} />
+                            <img src={yogaBg} alt="Yoga Class" loading="lazy" />
                             <div className="card-content">
                                 <h3>Yoga</h3>
                                 <p><strong>Instructor:</strong> Farisa</p>
@@ -28,27 +28,27 @@ const Program = () => {
                                 <p><strong>Duration:</strong> 8 Sessions</p>
                                 <p><strong>Dates:</strong> Feb 2 - Feb 18</p>
                                 <p className="text-primary" style={{ fontSize: '1.2rem', fontWeight: 'bold', margin: '10px 0' }}>Rs. 8,000</p>
-                                <Link to="/contact" className="btn">Register Now</Link>
+                                <Link to="/contact" className="btn" style={{ textAlign: 'center' }}>Register Now</Link>
                             </div>
                         </div>
 
                         {/* MMA */}
                         <div className="card">
-                            <img src={mmaBg} alt="MMA Training" loading="lazy" style={{ objectFit: 'contain', objectPosition: 'center', backgroundColor: '#fff' }} />
+                            <img src={mmaBg} alt="MMA Training" loading="lazy" />
                             <div className="card-content">
                                 <h3>MMA</h3>
-                                <p><strong>Instructor:</strong> Asad Khan</p>
+                                <p><strong>Instructor:</strong> Duane Castellino</p>
                                 <p><strong>Audience:</strong> Gents Only</p>
                                 <p><strong>Duration:</strong> 12 Sessions</p>
                                 <p><strong>Dates:</strong> Feb 5 - Mar 5</p>
                                 <p className="text-primary" style={{ fontSize: '1.2rem', fontWeight: 'bold', margin: '10px 0' }}>Rs. 10,000</p>
-                                <Link to="/contact" className="btn">Register Now</Link>
+                                <Link to="/contact" className="btn" style={{ textAlign: 'center' }}>Register Now</Link>
                             </div>
                         </div>
 
                         {/* Zumba */}
                         <div className="card">
-                            <img src={activePeopleBg} alt="Zumba Class" loading="lazy" style={{ objectFit: 'contain', objectPosition: 'center', backgroundColor: '#fff' }} />
+                            <img src={activePeopleBg} alt="Zumba Class" loading="lazy" />
                             <div className="card-content">
                                 <h3>Zumba</h3>
                                 <p><strong>Instructor:</strong> Sarah</p>
@@ -56,13 +56,12 @@ const Program = () => {
                                 <p><strong>Duration:</strong> 10 Sessions</p>
                                 <p><strong>Dates:</strong> Feb 10 - Mar 10</p>
                                 <p className="text-primary" style={{ fontSize: '1.2rem', fontWeight: 'bold', margin: '10px 0' }}>Rs. 9,000</p>
-                                <Link to="/contact" className="btn">Register Now</Link>
+                                <Link to="/contact" className="btn" style={{ textAlign: 'center' }}>Register Now</Link>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
-
 
             {/* Pricing Section */}
             <section className="section">
@@ -78,7 +77,7 @@ const Program = () => {
                                     <li><i className="fas fa-check text-primary" aria-hidden="true"></i> Floor Trainer</li>
                                     <li><i className="fas fa-check text-primary" aria-hidden="true"></i> Locker Access</li>
                                 </ul>
-                                <Link to="/contact" className="btn">Join Now</Link>
+                                <Link to="/contact" className="btn-outline">Join Now</Link>
                             </div>
                         </div>
 
@@ -106,7 +105,7 @@ const Program = () => {
                                     <li><i className="fas fa-check text-primary" aria-hidden="true"></i> 3 PT Sessions</li>
                                     <li><i className="fas fa-check text-primary" aria-hidden="true"></i> Diet Plan</li>
                                 </ul>
-                                <Link to="/contact" className="btn">Join Now</Link>
+                                <Link to="/contact" className="btn-outline">Join Now</Link>
                             </div>
                         </div>
 
@@ -119,7 +118,7 @@ const Program = () => {
                                     <li><i className="fas fa-check text-primary" aria-hidden="true"></i> 5 PT Sessions</li>
                                     <li><i className="fas fa-check text-primary" aria-hidden="true"></i> Advanced Diet Plan</li>
                                 </ul>
-                                <Link to="/contact" className="btn">Join Now</Link>
+                                <Link to="/contact" className="btn-outline">Join Now</Link>
                             </div>
                         </div>
                     </div>
